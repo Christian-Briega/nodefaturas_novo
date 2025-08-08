@@ -1,0 +1,19 @@
+{
+  "name": "nodefaturas_novo",
+  "version": "1.0.0",
+  "description": "SENAI School's projects",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Christian-Briega/nodefaturas_novo.git"
+  },
+  "author": "Christian",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Christian-Briega/nodefaturas_novo/issues"
+  },
+  "homepage": "https://github.com/Christian-Briega/nodefaturas_novo#readme"
+}
